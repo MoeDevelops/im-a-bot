@@ -1,0 +1,22 @@
+{
+  "name": "im-a-bot",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run --watch index.ts",
+    "start": "bun run index.ts",
+    "build": "bun build --compile --outfile out/im-a-bot index.ts",
+    "build:win": "bun build --compile --target bun-windows-x64 --outfile out/im-a-bot index.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.4",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "discord.js": "^14.22.1"
+  }
+}
